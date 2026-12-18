@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اسمار للسفر والسياحة</title>
+<meta name="description" content="اسمار للسفر والسياحة: باقات سياحية إلى السعودية وقطر والإمارات بأسعار تبدأ من 200$.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+/* ألوان الهوية: غيّرها من هنا فقط (مأخوذة من درجات الأخضر المصفر في الصورة المرفقة) */
+:root{--p:#4f5a0f;--pd:#2f3608;--a:#cfc93a;--ad:#b5ae22;--bg:#fbfaf0;--ink:#232712}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--ink)}
+.btn{background:var(--a);color:var(--pd);font-weight:800;border-radius:.6rem;transition:background .2s}
+.btn:hover{background:var(--ad)}
+.btn-o{border:1.5px solid rgba(255,255,255,.6);color:#fff;border-radius:.6rem;font-weight:700}
+.hero{background:linear-gradient(270deg,rgba(47,54,8,.92),rgba(47,54,8,.55)),radial-gradient(circle at 20% 80%,#cfc93a 0,#6d7a14 45%,#2f3608 100%)}
+.card-img{height:11rem;display:flex;align-items:flex-end;justify-content:flex-start;padding:.9rem;font-size:3.5rem}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- الهيدر -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-black/5">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+    <a href="#home" class="flex items-center gap-2 font-extrabold text-lg" style="color:var(--p)">
+      <img src="logo.png" alt="شعار اسمار للسفر والسياحة" class="h-10 w-auto" onerror="this.style.display='none'">
+      <span>اسمار للسفر والسياحة</span>
+    </a>
+    <nav class="hidden md:flex gap-6 text-sm font-semibold">
+      <a href="#home">الرئيسية</a><a href="#packages">باقاتنا</a><a href="#why">لماذا نحن</a><a href="#reviews">آراء العملاء</a><a href="#contact">تواصل معنا</a>
+    </nav>
+    <a href="#booking" class="btn px-4 py-2 text-sm">احجز رحلتك</a>
+  </div>
+</header>
+
+<!-- البانر -->
+<section id="home" class="hero text-white">
+  <div class="max-w-6xl mx-auto px-4 py-20 md:py-32">
+    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight max-w-2xl">السعودية وقطر والإمارات، برحلة واحدة منظمة</h1>
+    <p class="mt-5 text-lg md:text-xl max-w-xl text-white/85">باقات تشمل الطيران والفنادق والجولات، بأسعار تبدأ من 200$ للشخص.</p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="#packages" class="btn px-6 py-3">استعرض العروض</a>
+      <a href="#contact" class="btn-o px-6 py-3">تواصل معنا الآن</a>
+    </div>
+    <p class="mt-8 text-sm text-white/80">تأكيد سريع للحجز · دعم عبر واتساب · دفع آمن</p>
+  </div>
+</section>
+
+<!-- الباقات -->
+<section id="packages" class="py-16">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-extrabold text-center" style="color:var(--pd)">أشهر الباقات السياحية</h2>
+    <p class="text-center mt-2 text-black/60">باقات متكاملة بأسعار تبدأ من 200$</p>
+    <div id="pkgGrid" class="mt-10 grid gap-6 md:grid-cols-2"></div>
+  </div>
+</section>
+
+<!-- لماذا نحن -->
+<section id="why" class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-extrabold text-center" style="color:var(--pd)">لماذا تسافر معنا؟</h2>
+    <div class="mt-10 grid gap-5 md:grid-cols-2">
+      <div class="p-6 rounded-xl border border-black/10 flex gap-4"><span class="text-3xl">✈️</span><div><h3 class="font-bold text-lg">تذاكر وفنادق مضمونة</h3><p class="text-black/60 text-sm mt-1">حجوزات مؤكدة مع شركات طيران وفنادق موثوقة.</p></div></div>
+      <div class="p-6 rounded-xl border border-black/10 flex gap-4"><span class="text-3xl">🗺️</span><div><h3 class="font-bold text-lg">برامج سياحية متكاملة</h3><p class="text-black/60 text-sm mt-1">جداول يومية منظمة تشمل الجولات والإرشاد السياحي.</p></div></div>
+      <div class="p-6 rounded-xl border border-black/10 flex gap-4"><span class="text-3xl">💬</span><div><h3 class="font-bold text-lg">دعم فني 24/7</h3><p class="text-black/60 text-sm mt-1">فريق متاح على مدار الساعة طوال فترة رحلتك.</p></div></div>
+      <div class="p-6 rounded-xl border border-black/10 flex gap-4"><span class="text-3xl">🏷️</span><div><h3 class="font-bold text-lg">أفضل الأسعار</h3><p class="text-black/60 text-sm mt-1">عروض حصرية وباقات تناسب مختلف الميزانيات.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- الأرقام (أرقام تجريبية: عدّلها بأرقامك الحقيقية) -->
+<section class="py-14 text-white" style="background:var(--p)">
+  <div class="max-w-4xl mx-auto px-4 grid grid-cols-3 gap-4 text-center">
+    <div><div class="text-4xl md:text-5xl font-extrabold" style="color:var(--a)">+5,000</div><div class="text-sm mt-1 text-white/80">مسافر سعيد</div></div>
+    <div><div class="text-4xl md:text-5xl font-extrabold" style="color:var(--a)">3</div><div class="text-sm mt-1 text-white/80">وجهات رئيسية</div></div>
+    <div><div class="text-4xl md:text-5xl font-extrabold" style="color:var(--a)">+10</div><div class="text-sm mt-1 text-white/80">سنوات خبرة</div></div>
+  </div>
+</section>
+
+<!-- الآراء (آراء نموذجية: استبدلها بآراء عملائك) -->
+<section id="reviews" class="py-16">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-extrabold text-center" style="color:var(--pd)">آراء مسافرينا</h2>
+    <div class="mt-10 grid gap-5 md:grid-cols-3">
+      <figure class="p-6 bg-white rounded-xl border border-black/10"><div style="color:var(--ad)">★★★★★</div><blockquote class="mt-3 text-sm text-black/70">رحلة منظمة إلى دبي، والفندق والجولات كانت كما وُعدنا تماماً.</blockquote><figcaption class="mt-4 font-bold">أحمد المرعي</figcaption></figure>
+      <figure class="p-6 bg-white rounded-xl border border-black/10"><div style="color:var(--ad)">★★★★★</div><blockquote class="mt-3 text-sm text-black/70">تجربتي مع الدوحة كانت ممتازة، والرد على الواتساب سريع جداً.</blockquote><figcaption class="mt-4 font-bold">سارة عبدالله</figcaption></figure>
+      <figure class="p-6 bg-white rounded-xl border border-black/10"><div style="color:var(--ad)">★★★★★</div><blockquote class="mt-3 text-sm text-black/70">سعر مناسب وخدمة محترمة من الحجز حتى العودة.</blockquote><figcaption class="mt-4 font-bold">خالد العتيبي</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- نموذج الحجز -->
+<section id="booking" class="py-16 bg-white">
+  <div class="max-w-xl mx-auto px-4">
+    <div class="p-6 md:p-8 rounded-2xl border border-black/10 shadow-sm">
+      <h2 class="text-2xl md:text-3xl font-extrabold text-center" style="color:var(--pd)">احجز رحلتك القادمة الآن</h2>
+      <p class="text-center text-black/60 mt-2 text-sm">اترك بياناتك وسيتواصل معك مستشار السفر عبر واتساب.</p>
+      <div class="mt-6 space-y-4">
+        <label class="block text-sm font-semibold">الاسم الكامل
+          <input id="fName" type="text" placeholder="أدخل اسمك الكامل" class="mt-1 w-full border border-black/20 rounded-lg px-3 py-2.5"></label>
+        <label class="block text-sm font-semibold">رقم الواتساب
+          <input id="fPhone" type="tel" inputmode="tel" placeholder="رقم الهاتف" class="mt-1 w-full border border-black/20 rounded-lg px-3 py-2.5" dir="ltr" style="text-align:right"></label>
+        <div class="grid grid-cols-2 gap-3">
+          <label class="block text-sm font-semibold">الوجهة
+            <select id="fDest" class="mt-1 w-full border border-black/20 rounded-lg px-3 py-2.5 bg-white"></select></label>
+          <label class="block text-sm font-semibold">عدد المسافرين
+            <select id="fPax" class="mt-1 w-full border border-black/20 rounded-lg px-3 py-2.5 bg-white">
+              <option>1</option><option>2</option><option>3</option><option>4</option><option>5 أو أكثر</option></select></label>
+        </div>
+        <p id="fErr" class="text-red-700 text-sm hidden" role="alert">أدخل الاسم ورقم الواتساب للمتابعة.</p>
+        <button id="fSend" type="button" class="btn w-full py-3 text-lg">أرسل الطلب عبر واتساب</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- الفوتر -->
+<footer id="contact" class="text-white" style="background:var(--pd)">
+  <div class="max-w-6xl mx-auto px-4 py-12 grid gap-8 md:grid-cols-3">
+    <div>
+      <div class="flex items-center gap-2 font-extrabold text-lg">
+        <img src="logo.png" alt="شعار اسمار للسفر والسياحة" class="h-10 w-auto" onerror="this.style.display='none'">
+        <span>اسمار للسفر والسياحة</span>
+      </div>
+      <p class="mt-3 text-sm text-white/70">وجهتك لاكتشاف السعودية وقطر والإمارات براحة وأمان.</p>
+    </div>
+    <div>
+      <h3 class="font-bold mb-3">روابط سريعة</h3>
+      <ul class="space-y-2 text-sm text-white/80">
+        <li><a href="#home">الرئيسية</a></li><li><a href="#packages">باقاتنا</a></li><li><a href="#why">لماذا نحن</a></li><li><a href="#booking">احجز الآن</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-bold mb-3">تواصل معنا</h3>
+      <ul class="space-y-2 text-sm text-white/80">
+        <li>واتساب: <a href="https://wa.me/249997635084" dir="ltr" class="underline">0997635084</a></li>
+        <li>البريد: <a href="mailto:asmaredrees55@gmail.com" class="underline">asmaredrees55@gmail.com</a></li>
+        <li>الوجهات: السعودية، قطر، الإمارات</li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10 text-center text-xs text-white/60 py-4">© 2026 اسمار للسفر والسياحة. جميع الحقوق محفوظة.</div>
+</footer>
+
+<script>
+// رقم الواتساب بصيغة دولية بدون + أو أصفار (249 = السودان). عدّله إن كان رقمك من دولة أخرى.
+const WA = "249997635084";
+const pkgs = [
+  {n:"الرياض - السعودية", d:"5 أيام / 4 ليالٍ", p:200, e:"🕌", g:"#6d7a14,#2f3608", f:["طيران","فندق 4 نجوم","جولات يومية"]},
+  {n:"جدة - السعودية", d:"6 أيام / 5 ليالٍ", p:300, e:"🌊", g:"#3f7a6a,#1d3a33", f:["طيران","فندق 4 نجوم","رحلة بحرية"]},
+  {n:"الدوحة - قطر", d:"5 أيام / 4 ليالٍ", p:400, e:"🏙️", g:"#a8a21c,#4f5a0f", f:["طيران مباشر","فندق 5 نجوم","جولة المدينة"]},
+  {n:"دبي - الإمارات", d:"7 أيام / 6 ليالٍ", p:500, e:"🌆", g:"#cfc93a,#6d7a14", f:["طيران","فندق 5 نجوم","جولة تسوق وترفيه"]}
+];
+const grid = document.getElementById("pkgGrid"), sel = document.getElementById("fDest");
+pkgs.forEach((k,i)=>{
+  grid.insertAdjacentHTML("beforeend",
+  `<article class="bg-white rounded-2xl overflow-hidden border border-black/10 shadow-sm">
+    <div class="card-img" style="background:linear-gradient(135deg,${k.g})"><span aria-hidden="true">${k.e}</span></div>
+    <div class="p-5">
+      <h3 class="text-xl font-extrabold" style="color:var(--pd)">${k.n}</h3>
+      <p class="text-sm text-black/60 mt-1">${k.d}</p>
+      <ul class="flex flex-wrap gap-2 mt-3 text-xs">${k.f.map(x=>`<li class="px-2.5 py-1 rounded-full" style="background:#f1efc9">${x}</li>`).join("")}</ul>
+      <div class="mt-5 flex items-center justify-between">
+        <button class="btn px-5 py-2" data-i="${i}">احجز الآن</button>
+        <div class="text-sm text-black/60">ابتداءً من <b class="text-2xl" style="color:var(--p)">$${k.p}</b></div>
+      </div>
+    </div>
+  </article>`);
+  sel.insertAdjacentHTML("beforeend", `<option value="${k.n}">${k.n}</option>`);
+});
+grid.addEventListener("click", e=>{
+  const b = e.target.closest("button[data-i]"); if(!b) return;
+  sel.value = pkgs[b.dataset.i].n;
+  document.getElementById("booking").scrollIntoView({behavior:"smooth"});
+  setTimeout(()=>document.getElementById("fName").focus({preventScroll:true}),600);
+});
+document.getElementById("fSend").addEventListener("click", ()=>{
+  const n = fName.value.trim(), p = fPhone.value.trim(), err = document.getElementById("fErr");
+  if(!n || !p){ err.classList.remove("hidden"); return; }
+  err.classList.add("hidden");
+  const msg = `مرحباً، أرغب بحجز باقة: ${fDest.value}\nالاسم: ${n}\nرقم الواتساب: ${p}\nعدد المسافرين: ${fPax.value}`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, "_blank");
+});
+</script>
+</body>
+</html>
